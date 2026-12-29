@@ -1,5 +1,7 @@
 # ParcelPilot
 
+**Live demo:** https://parcel-pilot.streamlit.app/
+
 An AI-powered parcel tracking assistant built with Python and Streamlit.
 Ask questions in natural language — *"Where is PP-2026-0002?"*, *"Which
 parcels are delayed?"* — and the assistant answers by **calling real Python
